@@ -1,0 +1,2 @@
+description = "Draft or amend a Lean-backed system proposal for approval"
+prompt = "Draft or amend the project proposal for {{args}}. Write the specification in the project's Lean model first, declare repeated facts once, frame problems as clear questions backed by real measurements, compare only viable options, trace every component to a requirement or decision, set the time/cost box, and stop at the approval gate awaiting APPROVE / CHANGE / REJECT."

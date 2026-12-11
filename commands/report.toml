@@ -1,0 +1,2 @@
+description = "Write a verified results report after implementation"
+prompt = "Generate the results report for {{args}} from the project's Lean model and real test outputs. Open with a plain-language abstract, report every must requirement against its measured test result (PASS / FAIL / NOT RUN), list deferred non-must items, summarize gap classes and amendments used, compare estimates against actuals, and stop for human acceptance."

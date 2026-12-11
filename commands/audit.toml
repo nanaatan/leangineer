@@ -1,0 +1,2 @@
+description = "Run a read-only claim-drift and coverage audit"
+prompt = "Run a one-shot, read-only leangineer audit on {{args}}. Check for claim drift (one fact given two values across files or sections), missing requirement -> design -> test -> result links, failing must requirements, unverified claims, filler sections with no requirement link, and loop-control violations (more than 2 amendments or non-decreasing blocking gaps). Change no files."

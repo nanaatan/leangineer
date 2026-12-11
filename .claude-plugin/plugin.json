@@ -1,0 +1,12 @@
+{
+  "name": "leangineer",
+  "version": "0.2.1",
+  "description": "Gated software engineering workflow with a single-source-of-truth Lean 4 system model: proposal, implementation with loop control, claim-drift audits, and verified results reports.",
+  "author": {
+    "name": "Leangineer Contributors"
+  },
+  "license": "MIT",
+  "hooks": [
+    "./hooks/claude-hooks.json"
+  ]
+}

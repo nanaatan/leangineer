@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "leangineer",
+  "description": "Gated agentic software delivery backed by a verified Lean 4 system model.",
+  "owner": {
+    "name": "Leangineer Contributors"
+  },
+  "plugins": [
+    {
+      "name": "leangineer",
+      "description": "Proposal -> implementation -> report workflow with Lean-checked links, claim-drift audits, and bounded amendment loops.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

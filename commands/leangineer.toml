@@ -1,0 +1,2 @@
+description = "Toggle leangineer workflow (on/off/default) or check status"
+prompt = "Handle leangineer entry mode with argument {{args}}. If 'off', pause leangineer workflow rules for this session. If 'on' or empty while off, activate the leangineer two-loop workflow: release loop (proposal -> slices -> release report) and slice loop (design -> build -> test -> slice report) with bounded loop control. Report the active status concisely."

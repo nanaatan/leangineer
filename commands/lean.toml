@@ -1,0 +1,2 @@
+description = "Apply Lean-first modeling rules and turn corrections into guards"
+prompt = "Apply Lean-first specification rules to {{args}}. Edit the Lean source model first and never hand-edit generated documents. Declare each fact once with unique key and (subject, property), reference facts via {fact_key} placeholders with no hand-typed digits in raw prose, add #guard checks for any reviewer correction in the same turn, run lean to verify all guards pass, inspect fact usage with lean --run <model>.lean facts, and regenerate the rendered output."

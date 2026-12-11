@@ -1,0 +1,18 @@
+{
+  "name": "leangineer",
+  "version": "0.2.1",
+  "description": "Claude Code plugin for gated software engineering with a verified Lean 4 system model.",
+  "license": "SEE LICENSE IN LICENSE",
+  "files": [
+    ".claude-plugin/",
+    "AGENTS.md",
+    "commands/",
+    "hooks/",
+    "skills/",
+    "template/",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
